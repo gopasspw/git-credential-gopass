@@ -15,7 +15,7 @@ func getVersion() semver.Version {
 	return semver.Version{
 		Major: 1,
 		Minor: 17,
-		Patch: 6,
+		Patch: 7,
 		Pre: []semver.PRVersion{
 			{VersionStr: "git"},
 		},
