@@ -1,3 +1,7 @@
+## 1.17.8
+
+- Bump dependencies to gopass release v1.17.8
+
 ## 1.17.7
 
 - Bump dependencies to gopass release v1.17.7
