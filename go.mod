@@ -7,7 +7,7 @@ require (
 	github.com/fatih/color v1.19.0
 	github.com/gopasspw/gopass v1.18.3
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.15.2
+	github.com/urfave/cli/v3 v3.16.0
 )
 
 require (
