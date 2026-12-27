@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/blang/semver/v4 v4.0.0
 	github.com/fatih/color v1.19.0
-	github.com/gopasspw/gopass v1.18.2
+	github.com/gopasspw/gopass v1.18.3
 	github.com/stretchr/testify v1.12.1
 	github.com/urfave/cli/v3 v3.15.2
 )
@@ -54,6 +54,7 @@ require (
 	github.com/skeema/knownhosts v1.3.3 // indirect
 	github.com/twpayne/go-pinentry/v4 v4.0.1 // indirect
 	github.com/xanzy/ssh-agent v0.3.3 // indirect
+	github.com/xhit/go-str2duration/v2 v2.2.0 // indirect
 	github.com/xrash/smetrics v0.0.0-20261013231157-39c47d93efba // indirect
 	github.com/zalando/go-keyring v0.2.9 // indirect
 	github.com/zeebo/blake3 v0.3.0 // indirect
